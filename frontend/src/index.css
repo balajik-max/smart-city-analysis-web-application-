@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+}
+:root.dark {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: #f8fafc;
+  color: #0f172a;
+}
+.dark body {
+  background: #0a0e14;
+  color: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 8px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #2a3140;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #3a4356;
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(255, 255, 255, 0.7) !important;
+  color: #475569 !important;
+}
+.dark .maplibregl-ctrl-attrib {
+  background: rgba(10, 14, 20, 0.7) !important;
+  color: #9ca3af !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: #334155 !important;
+}
+.dark .maplibregl-ctrl-attrib a {
+  color: #cbd5e1 !important;
+}
+.maplibregl-ctrl-group {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+}
+.dark .maplibregl-ctrl-group {
+  background: #12161f !important;
+  border: 1px solid #232838 !important;
+}
+.maplibregl-ctrl-group button {
+  background: transparent !important;
+}
+.maplibregl-ctrl-group button + button {
+  border-top: 1px solid #e2e8f0 !important;
+}
+.dark .maplibregl-ctrl-group button + button {
+  border-top: 1px solid #232838 !important;
+}
+.dark .maplibregl-ctrl-icon {
+  filter: invert(1);
+}
